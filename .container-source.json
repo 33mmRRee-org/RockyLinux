@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "distribution": "RockyLinux",
+  "upstream": "https://git.resf.org/sig_core/kickstarts.git",
+  "ref": "r8",
+  "revision": "d77ad9dcb23c995b0b500dcd95cbe10fccf38c91"
+}
